@@ -1,0 +1,11 @@
+{
+  "name": "event-bridge",
+  "version": "1.0.0",
+  "description": "Full-stack platform for organizing local tech meetups.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "P1Piyush",
+  "license": "MIT"
+}
